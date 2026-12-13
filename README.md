@@ -1,3 +1,6 @@
+> [!NOTE]
+> **Archived:** Replaced by [tilekeeper](https://github.com/mschulkind-oss/tilekeeper).
+
 <div align="center">
 
 # layman
